@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | ФК Торнадо</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            ⚽ ФК Торнадо
+        </div>
+
+        <nav>
+            <a href="#" class="active">Главная</a>
+            <a href="#">Мои тренировки</a>
+            <a href="#">Новости</a>
+            <a href="#">Настройки</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+
+        <header class="topbar">
+            <h1>Личный кабинет</h1>
+
+            <div class="user">
+                <div class="avatar">А</div>
+                <span>Александр</span>
+            </div>
+        </header>
+
+        <section class="profile-card">
+            <h2>Добро пожаловать!</h2>
+            <p>Следите за тренировками, новостями клуба и персональными уведомлениями.</p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Ближайшая тренировка</h3>
+                <p>📅 18 декабря, 19:00</p>
+                <p>📍 Стадион Торнадо</p>
+            </div>
+
+            <div class="card">
+                <h3>Ваш статус</h3>
+                <p>Активный участник клуба</p>
+            </div>
+
+        </section>
+
+        <section class="news-block">
+            <div class="section-title">
+                <h2>Персональные новости</h2>
+            </div>
+
+            <div class="news-list" id="newsList"></div>
+        </section>
+
+        <section class="notifications">
+
+            <h2>Уведомления</h2>
+
+            <div class="settings">
+
+                <label>
+                    <input type="checkbox" id="trainingNews">
+                    Новости тренировок
+                </label>
+
+                <label>
+                    <input type="checkbox" id="clubNews">
+                    Новости клуба
+                </label>
+
+                <label>
+                    <input type="checkbox" id="matchesNews">
+                    Матчи и турниры
+                </label>
+
+            </div>
+
+            <button id="saveBtn">
+                Сохранить настройки
+            </button>
+
+            <div class="message" id="message"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
